@@ -65,21 +65,29 @@ abstract public class Rarrays extends QuietAlgorithm {
 		//  Make a new array of the new size
 		//       This should be a local variable, not an instance variable
 		//
+		int[] arr = new int[newSize];
 		
 		//  tick appropriately to account for Java initializing
 		//    the elements of this new array to 0
 		//
+		ticker.tick(2);
 		
 		//
 		//  Copy the elements of the current array to the new one
 		//    tick appropriately to account for each copied element
 		//
 		//
+		for (int i = 0; i<array.length; i++) {
+			arr[i] = array[i]; 
+			ticker.tick(1);
+		}
 		
 		//  Assign your local array to the array reference, 
 		//    so that code elsewhere using the "array" instance variable
 		//    will now reference the new, bigger one
 		//
+		array = arr;
+		ticker.tick(1); 
 	}
 	
 	/**

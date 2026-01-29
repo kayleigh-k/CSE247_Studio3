@@ -4,7 +4,7 @@ Students in your studio group:
 
     Name        WUSTLKey (e.g. "a.bear")
 	
-1.
+1. 
 2.
 3.
 4.
@@ -13,9 +13,9 @@ Students in your studio group:
 
 Below each question, type in your short, to-the-point answers.
 
-Question A1:
+Question A1: expontential, n^2
 
-Question A2:
+Question A2: 
 
 Question A3:
 
